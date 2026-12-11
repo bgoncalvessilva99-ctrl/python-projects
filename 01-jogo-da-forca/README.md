@@ -1,44 +1,43 @@
-# 🎮 Jogo da Forca em Python
+# Jogo da Forca em Python
 
-## 🎯 Objetivo do projeto
+## Sobre o projeto
 
-Desenvolver um jogo interativo executado no terminal, aplicando conceitos de lógica de programação, algoritmos, programação modular e manipulação de arquivos utilizando Python.
+Projeto acadêmico desenvolvido durante a graduação em Análise e Desenvolvimento de Sistemas (ADS), com o objetivo de aplicar conceitos de lógica de programação, modularização, estruturas de dados e manipulação de arquivos em Python.
 
-Projeto desenvolvido durante minha formação em Análise e Desenvolvimento de Sistemas.
+O jogo é executado pelo terminal e possui um sistema de pontuação com armazenamento do histórico de partidas.
 
-## 🛠️ Ferramentas e tecnologias
+## Tecnologias utilizadas
 
-- Python 3
+- Python
 - PyCharm
-- Biblioteca random
-- Manipulação de arquivos TXT
+- Git e GitHub
+- Arquivos TXT
 
-## 🎮 Funcionalidades
+## Funcionalidades
 
 - Menu interativo.
 - Sorteio aleatório de palavras.
-- Identificação do jogador.
-- Controle de letras digitadas.
-- Controle de acertos e erros.
-- Representação visual da forca no terminal.
-- Limite de seis erros por partida.
+- Validação das entradas do jogador.
+- Controle de letras utilizadas.
+- Representação visual da forca.
 - Sistema de pontuação.
-- Armazenamento do histórico de partidas.
+- Histórico de partidas.
+- Tratamento de exceções.
 
-## 📂 Estrutura do projeto
+## Estrutura do projeto
 
 | Arquivo | Responsabilidade |
 |---|---|
-| main.py | Menu principal e inicialização |
+| main.py | Menu principal |
 | jogo.py | Lógica e regras do jogo |
-| desenhos.py | Representação visual e pontuação |
+| desenhos.py | Interface visual e pontuação |
 | fileHandler.py | Manipulação de arquivos |
 | palavras.txt | Banco de palavras |
 | score.txt | Histórico de pontuações |
 
-## 🏆 Sistema de pontuação
+## Sistema de pontuação
 
-| Quantidade de erros | Pontuação |
+| Erros | Pontuação |
 |---|---:|
 | 0 | 1000 |
 | 1 | 800 |
@@ -48,49 +47,50 @@ Projeto desenvolvido durante minha formação em Análise e Desenvolvimento de S
 | 5 | 100 |
 | 6 | 0 |
 
-## 💻 Conceitos aplicados
+## Demonstração
 
-- Lógica de programação.
-- Algoritmos.
-- Programação modular.
-- Funções e parâmetros.
-- Estruturas condicionais.
-- Estruturas de repetição.
-- Manipulação de listas e strings.
-- Importação de módulos.
-- Tratamento de exceções.
-- Leitura e escrita de arquivos.
-- Persistência de dados.
-- Geração aleatória de valores.
+![Jogo da Forca em execução](demonstracao.png)
 
-## ▶️ Como executar
+## Como executar
 
-1. Baixe os arquivos do projeto.
-2. Mantenha todos os arquivos na mesma pasta.
-3. Certifique-se de possuir o Python 3 instalado.
-4. Abra o terminal dentro da pasta do projeto.
-5. Execute o comando:
+1. Baixe ou clone o repositório.
+2. Acesse a pasta 01-jogo-da-forca.
+3. Execute o comando:
 
 ```bash
 python main.py
 ```
 
-Não é necessária a instalação de bibliotecas externas.
+Não é necessário instalar bibliotecas externas.
 
-## 📚 Aprendizados
+## Conhecimentos aplicados
 
-O desenvolvimento deste projeto permitiu consolidar conhecimentos de lógica de programação, organização de código em módulos, manipulação de arquivos e construção de aplicações interativas.
+- Lógica de programação.
+- Programação modular.
+- Funções.
+- Listas e dicionários.
+- Estruturas condicionais e de repetição.
+- Manipulação de arquivos.
+- Tratamento de exceções.
+- Validação de dados.
+- Testes funcionais.
 
-## 🚀 Melhorias futuras
+## Melhorias realizadas
 
-- Aprimoramento da validação de entradas.
-- Melhoria do tratamento de exceções.
-- Classificação das pontuações.
-- Implementação de níveis de dificuldade.
-- Desenvolvimento de uma interface gráfica.
+O projeto foi originalmente desenvolvido durante as atividades acadêmicas e posteriormente revisado com apoio de inteligência artificial para melhorar a organização do código, o tratamento de exceções e a validação das entradas, preservando a lógica original.
 
----
+## Melhorias futuras
 
-**Desenvolvido por Bruno Gonçalves da Silva**
+- Ranking de jogadores.
+- Níveis de dificuldade.
+- Interface gráfica.
+- Armazenamento de dados em banco de dados.
 
-Projeto acadêmico | Python | Lógica de Programação
+## Autor
+
+Bruno Gonçalves da Silva
+
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em Business Intelligence e Análise de Dados.
+
+[LinkedIn](https://www.linkedin.com/in/bruno-gon%C3%A7alves-da-silva-22b76315b/)
+
