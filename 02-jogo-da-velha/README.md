@@ -47,6 +47,22 @@ o computador.
 | main.py | Lógica, funções e execução do jogo |
 | README.md | Documentação do projeto |
 
+## Demonstração
+
+![Jogo da Velha em execução](demonstracao.png)
+
+## Testes funcionais
+
+- Inicialização correta do tabuleiro.
+- Validação de entradas inválidas.
+- Validação de posições ocupadas.
+- Execução de movimentos válidos.
+- Identificação de vitória do jogador.
+- Identificação de vitória do computador.
+- Identificação de empate.
+
+Todos os cenários foram testados no PyCharm.
+
 ## Como executar
 
 1. Baixe ou clone o repositório.
