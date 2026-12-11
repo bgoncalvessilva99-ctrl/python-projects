@@ -1,49 +1,67 @@
 def imprimir_palavra_secreta(palavra, acertos):
     adivinha = ""
+
     for letra in palavra:
         if letra in acertos:
             adivinha += letra
         else:
             adivinha += '\u2588'
-    print(f'ADIVINHE ({len(palavra)} letras): ')
+
+    print(f'\nADIVINHE ({len(palavra)} letras):')
+
     for letra in adivinha:
         print(f'{letra} ', end='')
+
     print()
-    
+
     return adivinha
 
-def desenhar_forca(erros):     
-    score = 1000
-    
-    print("X==:==")
+
+def desenhar_forca(erros):
+
+    # Sistema de pontuação
+    pontuacoes = {
+        0: 1000,
+        1: 800,
+        2: 600,
+        3: 400,
+        4: 200,
+        5: 100,
+        6: 0
+    }
+
+    score = pontuacoes.get(erros, 0)
+
+    # Estrutura da forca
+    print("\nX==:==")
     print("X  :  ")
+
+    # Cabeça
     if erros >= 1:
-        print('X  O  ')
-        score = 800
+        print("X  O")
     else:
-        print('X')
-        
-    linha2 = ""
+        print("X")
+
+    # Tronco e braços
     if erros == 2:
-        linha2 = "  | "
-        score = 600
+        print("X  |")
     elif erros == 3:
-        linha2 = " /| "
-        score = 400
+        print("X /|")
     elif erros >= 4:
-        linha2 = " /|\ "
-        score = 200
-    print(f"X{linha2}")
-    
-    linha3 = ""
+        print("X /|\\")
+    else:
+        print("X")
+
+    # Pernas
     if erros == 5:
-        linha3 += " / "
-        score = 100
+        print("X /")
     elif erros >= 6:
-        linha3 += " / \ "
-        score = 0
-    print(f"X{linha3}")
-    
-    print(f"X\n=======")
-    
+        print("X / \\")
+    else:
+        print("X")
+
+    # Base da forca
+    print("X")
+    print("=======")
+
     return score
